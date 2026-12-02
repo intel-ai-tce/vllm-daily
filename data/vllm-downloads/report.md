@@ -1,6 +1,6 @@
 # vLLM download statistics
 
-Collected at **2026-11-30T22:27:52+00:00**.
+Collected at **2026-12-02T06:57:47+00:00**.
 
 Status: **complete** (0 warnings).
 
@@ -8,23 +8,23 @@ Status: **complete** (0 warnings).
 
 | Source | Metric | Distribution / architecture | Count | Freshness |
 | --- | --- | --- | ---: | --- |
-| docker_hub | total_pulls | vllm-openai-cpu | 675,462 | current run |
-| docker_hub | total_pulls | vllm-openai | 46,705,239 | current run |
-| github_releases | wheel_downloads_total | x86_64 | 612,735 | current run |
-| github_releases | wheel_downloads_total | aarch64 | 120,517 | current run |
+| docker_hub | total_pulls | vllm-openai-cpu | 691,282 | current run |
+| docker_hub | total_pulls | vllm-openai | 46,967,258 | current run |
+| github_releases | wheel_downloads_total | x86_64 | 621,510 | current run |
+| github_releases | wheel_downloads_total | aarch64 | 122,964 | current run |
 | github_releases | wheel_downloads_total | other | 0 | current run |
 
 ## Previous monthly activity
 
-Period: **2026-10-23 to 2026-11-01** (partial baseline period).
+Period: **2026-11-01 to 2026-12-02** (partial baseline period).
 
 | Source | Metric | Distribution / architecture | Events during period |
 | --- | --- | --- | ---: |
-| docker_hub | total_pulls | vllm-openai | 1,293,239 |
-| docker_hub | total_pulls | vllm-openai-cpu | 46,605 |
-| github_releases | wheel_downloads_total | aarch64 | 7,754 |
+| docker_hub | total_pulls | vllm-openai | 5,058,007 |
+| docker_hub | total_pulls | vllm-openai-cpu | 188,538 |
+| github_releases | wheel_downloads_total | aarch64 | 31,459 |
 | github_releases | wheel_downloads_total | other | 0 |
-| github_releases | wheel_downloads_total | x86_64 | 35,638 |
+| github_releases | wheel_downloads_total | x86_64 | 192,951 |
 
 Monthly activity is the difference between cumulative counters at successive month-boundary snapshots; it is not reconstructed from current totals.
 
