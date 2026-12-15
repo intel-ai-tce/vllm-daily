@@ -1,713 +1,740 @@
 {
-  "collection_timestamp_utc": "2026-12-07T22:47:53+00:00",
+  "collection_timestamp_utc": "2026-12-15T06:33:03+00:00",
   "status": "complete",
   "warning_count": 0,
   "warnings": [],
   "metrics": [
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "docker_hub",
       "metric": "total_pulls",
       "label": "vllm-openai-cpu",
-      "count": 736489,
+      "count": 776873,
       "notes": "Repository-wide cumulative pulls; may include nightly/non-release tags",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "docker_hub",
       "metric": "total_pulls",
       "label": "vllm-openai",
-      "count": 48050449,
+      "count": 49367310,
       "notes": "Repository-wide cumulative pulls; may include nightly/non-release tags",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.35.0 / vllm-0.35.0+cpu-cp38-abi3-macosx_11_0_arm64.whl",
+      "count": 2036,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.35.0 / vllm-0.35.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl",
+      "count": 1637,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.35.0 / vllm-0.35.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl",
+      "count": 6209,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.34.0 / vllm-0.34.0+cpu-cp38-abi3-macosx_11_0_arm64.whl",
-      "count": 6923,
+      "count": 9251,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.34.0 / vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl",
-      "count": 2853,
+      "count": 3679,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.34.0 / vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl",
-      "count": 9599,
+      "count": 19907,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.33.0rc3 / vllm-0.33.0+cpu-cp38-abi3-macosx_11_0_arm64.whl",
-      "count": 7067,
+      "count": 7719,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.33.0rc3 / vllm-0.33.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl",
-      "count": 6250,
+      "count": 6382,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.33.0rc3 / vllm-0.33.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl",
-      "count": 15191,
+      "count": 15792,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.32.0 / vllm-0.32.0+cpu-cp38-abi3-macosx_11_0_arm64.whl",
-      "count": 10360,
+      "count": 67981,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.32.0 / vllm-0.32.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl",
-      "count": 5990,
+      "count": 6024,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.32.0 / vllm-0.32.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl",
-      "count": 63154,
+      "count": 69209,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.31.0 / vllm-0.31.0+cpu-cp312-cp312-macosx_11_0_arm64.whl",
-      "count": 6876,
+      "count": 6925,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.31.0 / vllm-0.31.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl",
-      "count": 5302,
+      "count": 5323,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.31.0 / vllm-0.31.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl",
-      "count": 31634,
+      "count": 33186,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.30.0 / vllm-0.30.0+cpu-cp312-cp312-macosx_11_0_arm64.whl",
-      "count": 8186,
+      "count": 8277,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.30.0 / vllm-0.30.0+cpu-cp38-abi3-manylinux_2_39_aarch64.whl",
-      "count": 1244,
+      "count": 1320,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.30.0 / vllm-0.30.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl",
-      "count": 72413,
+      "count": 72550,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.29.0 / vllm-0.29.0+cpu-cp312-cp312-macosx_11_0_arm64.whl",
-      "count": 3723,
+      "count": 3793,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.29.0 / vllm-0.29.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 8338,
+      "count": 8368,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.29.0 / vllm-0.29.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 18354,
+      "count": 18510,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.28.0 / vllm-0.28.0+cpu-cp312-cp312-macosx_11_0_arm64.whl",
-      "count": 5011,
+      "count": 5043,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.28.0 / vllm-0.28.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 2025,
+      "count": 2129,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.28.0 / vllm-0.28.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 10105,
+      "count": 10389,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.27.1 / vllm-0.27.1+cpu-cp312-cp312-macosx_11_0_arm64.whl",
-      "count": 3110,
+      "count": 3114,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.27.1 / vllm-0.27.1+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 6050,
+      "count": 6058,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.27.1 / vllm-0.27.1+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 9841,
+      "count": 9883,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.27.0 / vllm-0.27.0+cpu-cp312-cp312-macosx_11_0_arm64.whl",
-      "count": 382,
+      "count": 383,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.27.0 / vllm-0.27.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 63,
+      "count": 66,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.27.0 / vllm-0.27.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 1432,
+      "count": 1458,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.26.0 / vllm-0.26.0+cpu-cp312-cp312-macosx_11_0_arm64.whl",
-      "count": 3201,
+      "count": 3203,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.26.0 / vllm-0.26.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 10466,
+      "count": 10472,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.26.0 / vllm-0.26.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 13991,
+      "count": 14185,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.25.1 / vllm-0.25.1+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 3401,
+      "count": 3402,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.25.1 / vllm-0.25.1+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 14525,
+      "count": 15177,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.25.0 / vllm-0.25.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 163,
+      "count": 168,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.25.0 / vllm-0.25.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 1199,
+      "count": 1219,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.24.0 / vllm-0.24.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 210,
+      "count": 220,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.24.0 / vllm-0.24.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 11589,
+      "count": 11934,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.23.0 / vllm-0.23.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 1624,
+      "count": 1631,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.23.0 / vllm-0.23.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 275246,
+      "count": 275625,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.22.1 / vllm-0.22.1+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 137,
+      "count": 139,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.22.1 / vllm-0.22.1+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 1394,
+      "count": 1410,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.22.0 / vllm-0.22.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 118,
+      "count": 127,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.22.0 / vllm-0.22.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 2424,
+      "count": 2458,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.21.0 / vllm-0.21.0+cpu-cp38-abi3-manylinux_2_34_aarch64.whl",
-      "count": 259,
+      "count": 271,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.21.0 / vllm-0.21.0+cpu-cp38-abi3-manylinux_2_34_x86_64.whl",
-      "count": 15099,
+      "count": 15153,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.20.2 / vllm-0.20.2+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 238,
+      "count": 240,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.20.2 / vllm-0.20.2+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 2482,
+      "count": 2515,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.20.1 / vllm-0.20.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 247,
+      "count": 250,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.20.1 / vllm-0.20.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 2235,
+      "count": 2249,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.20.0 / vllm-0.20.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 222,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.20.0 / vllm-0.20.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 2224,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.19.1 / vllm-0.19.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 17168,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.19.1 / vllm-0.19.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 36986,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.19.0 / vllm-0.19.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 278,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.19.0 / vllm-0.19.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 3864,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.18.1 / vllm-0.18.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 935,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.18.1 / vllm-0.18.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 5153,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.18.0 / vllm-0.18.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 114,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.18.0 / vllm-0.18.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 2284,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.17.1 / vllm-0.17.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 73,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.17.1 / vllm-0.17.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 2186,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.17.0 / vllm-0.17.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 97,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.17.0 / vllm-0.17.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 2503,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.16.0 / vllm-0.16.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 752,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.16.0 / vllm-0.16.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 1283,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.15.1 / vllm-0.15.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 267,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.15.1 / vllm-0.15.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 6840,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.15.0 / vllm-0.15.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 154,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.15.0 / vllm-0.15.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 800,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.14.1 / vllm-0.14.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
+      "count": 197,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.14.1 / vllm-0.14.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
+      "count": 1941,
+      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
+      "stale": false
+    },
+    {
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
+      "source": "github_releases",
+      "metric": "wheel_downloads",
+      "label": "v0.14.0 / vllm-0.14.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
       "count": 210,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.20.0 / vllm-0.20.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 2174,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.19.1 / vllm-0.19.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 17164,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.19.1 / vllm-0.19.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 36931,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.19.0 / vllm-0.19.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 273,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.19.0 / vllm-0.19.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 3780,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.18.1 / vllm-0.18.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 840,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.18.1 / vllm-0.18.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 4984,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.18.0 / vllm-0.18.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 112,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.18.0 / vllm-0.18.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 2265,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.17.1 / vllm-0.17.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 72,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.17.1 / vllm-0.17.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 2170,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.17.0 / vllm-0.17.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 96,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.17.0 / vllm-0.17.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 2441,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.16.0 / vllm-0.16.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 751,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.16.0 / vllm-0.16.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 1246,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.15.1 / vllm-0.15.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 266,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.15.1 / vllm-0.15.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 6808,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.15.0 / vllm-0.15.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 153,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.15.0 / vllm-0.15.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 792,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.14.1 / vllm-0.14.1+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 196,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.14.1 / vllm-0.14.1+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 1922,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
-      "source": "github_releases",
-      "metric": "wheel_downloads",
-      "label": "v0.14.0 / vllm-0.14.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 203,
-      "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
-      "stale": false
-    },
-    {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.14.0 / vllm-0.14.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 2364,
+      "count": 2422,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.13.0 / vllm-0.13.0+cpu-cp38-abi3-manylinux_2_35_aarch64.whl",
-      "count": 399,
+      "count": 400,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=aarch64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads",
       "label": "v0.13.0 / vllm-0.13.0+cpu-cp38-abi3-manylinux_2_35_x86_64.whl",
-      "count": 1575,
+      "count": 1610,
       "notes": "Official published non-prerelease +cpu wheel; host architecture=x86_64",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads_total",
       "label": "x86_64",
-      "count": 641359,
+      "count": 669114,
       "notes": "All fetched published non-prerelease GitHub release +cpu wheel assets",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads_total",
       "label": "aarch64",
-      "count": 130552,
+      "count": 196498,
       "notes": "All fetched published non-prerelease GitHub release +cpu wheel assets",
       "stale": false
     },
     {
-      "timestamp_utc": "2026-12-07T22:47:53+00:00",
+      "timestamp_utc": "2026-12-15T06:33:03+00:00",
       "source": "github_releases",
       "metric": "wheel_downloads_total",
       "label": "other",
